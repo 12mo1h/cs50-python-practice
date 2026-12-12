@@ -1,14 +1,5 @@
-# CS50 Python Practice
+# ➡️ Moved
 
-This repository contains my solutions and practice files from the CS50 course.
+This repository has moved into **[learning-python](https://github.com/12mo1h/python-course-tasks/tree/main/cs50)**, together with my other Python practice, with its full history.
 
-## Topics Covered
-- Python basics
-- Problem solving
-- Loops and conditions
-- Functions
-- File handling
-- Small experiments and practice scripts
-
-## Notes
-These files are part of my learning journey through CS50 and represent hands-on practice rather than final projects.
+The files here are no longer updated.
